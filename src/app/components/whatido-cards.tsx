@@ -10,7 +10,7 @@ export default function WhatIDoCards() {
         <h4 className="p-[10px] text-center text-[24px] font-medium">
           Software Development
         </h4>
-        <p className="text-[14px] text-justify lg:text-[16px]">{`I build robust, scalable applications with a focus on performance and maintainability. From architecting cross-platform mobile solutions to streamlining deployment pipelines, I ensure the logic is as seamless as the user experience.`}</p>
+        <p className="text-[14px] text-justify lg:text-[16px]">{`I develop maintainable web applications using MVC architecture, with structured data models, clear backend logic and role-based access control (RBAC). Git and GitHub keep my code versioned and collaboration organized.`}</p>
       </ScrollAnimation>
       <ScrollAnimation
         animation="slide-in-left"
@@ -19,7 +19,7 @@ export default function WhatIDoCards() {
         <h4 className="p-[10px] text-center text-[24px] font-medium">
           UX/UI Design
         </h4>
-        <p className="text-[14px] text-justify lg:text-[16px]">{`Design is more than just aesthetics, it's about how a product feels and functions. I focus on creating intuitive interfaces that turn complex data into actionable insights through thoughtful interaction and visual clarity.`}</p>
+        <p className="text-[14px] text-justify lg:text-[16px]">{`I translate Figma wireframes into responsive, accessible interfaces, turning complex datasets into clear visualizations that support decisions.`}</p>
       </ScrollAnimation>
     </div>
   );
