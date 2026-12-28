@@ -38,7 +38,7 @@ export default function Hero() {
 								Harvey Dangel,
 							</h2>
 							<h2 className="mt-4 text-[14px] lg:text-[24px]">
-								Software Engineer
+								Software Developer 
 							</h2>
 						</motion.div>
 						<motion.div

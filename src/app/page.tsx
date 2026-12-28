@@ -19,7 +19,7 @@ export default function Home() {
 						<div className="flex justify-center max-w-6xl mx-auto px-[12px] py-[24px] gap-[12px]">
 							<p className="text-[128px] font-extrabold text-amber-400 -mt-5 -mb-20 relative">{`"`}</p>
 							<p className="text-inverse font-semibold text-[24px] my-5 italic lg:text-[32px] ">
-								{`Building Scalable Solutions, One Line at a Time.`}
+								{`Building Solutions, One Line at a Time.`}
 							</p>
 						</div>
 					</div>
@@ -33,21 +33,19 @@ export default function Home() {
 							</h3>
 							<div className="flex flex-col gap-8">
 								<p className="text-primary text-justify text-lg px-8 leading-relaxed">
-									{`I specialize in building interactive and efficient web applications using `}
+									{`I'm a full-stack developer working primarily with `}
 									<strong className="italic">
 										Laravel, HTML, CSS, JavaScript, MySQL, and PHP.
 									</strong>
-									{` I am also familiar with `}
+									{` My toolkit also includes `}
 									<strong className="italic">
-										Node.js, Tailwind CSS, React library
+										React, Next.js, Node.js,
 									</strong>
-									{`, and on top of that, `}
-									<strong className="italic">Next.js framework</strong>
-									{`. I enjoy solving complex problems and continuously learning
-									new technologies to improve my craft.`}
+									{` and `}
+									<strong className="italic">Tailwind CSS.</strong>
 								</p>
 								<p className="text-primary text-justify text-lg px-8 leading-relaxed">
-									{`My expertise includes developing full-stack applications, optimizing database performance, and creating responsive user interfaces. I have experience working on collaborative projects, and following best coding practices in building scalable applications.`}
+									{`I build web applications end to end, from system architecture and database modeling to responsive front-end components.`}
 								</p>
 							</div>
 						</div>
